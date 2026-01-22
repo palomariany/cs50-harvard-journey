@@ -1,0 +1,21 @@
+*primeira semana cs50- Esse repositorio documenta meu aprendizado no Havard University "CS50's Introduction to computer Sciene"
+*Data: 21 a 23 de dezembro
+Progresso:
+Aula atual: Aula 1-(introdução ao C)
+status: Fundamentos compreendidos, pratica em desenvolvimento
+
+##CONCEITOS APRENDIDOS
+-Bits e Binarios- como computadores representam informações
+-ASCII- Letras com numeros (A=65, B=66)
+-Algoritimos: pensamento lógico para resolver problemas 
+-Scrath- Programa visual como introdução
+-Transição para C: mesma lógica, sintaxe diferente
+##Priximos passos:
+-Aprender a sintaxe basica de C (printf, variaveis, if/else)
+-Primeiros programas funcionais 
+-Commit regulares documentando progresso
+
+##Contato:
+Estudante de análise e desenvolvimento de sistemas 
+Objetivo: Criar base sólida em Ciência da computação
+Metodologia: Havard CS50+Prática diaria
